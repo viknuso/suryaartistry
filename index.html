@@ -64,18 +64,6 @@ a{color:inherit}
 .section-head h2{font-size:clamp(2rem,3.6vw,2.8rem)}
 .section-head p{max-width:40ch;color:#4a433d}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-@media (max-width:640px){
-  .wrap{padding:0 14px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .section-head{margin-bottom:28px}
-  .card{border-radius:18px}
-  .card-body{padding:12px;gap:6px}
-  .card-body h3{font-size:1.25rem}
-  .meta{font-size:.74rem}
-  .details{font-size:.78rem;margin-top:0}
-  .price{font-size:.95rem;padding-top:8px}
-  .enquire{margin-top:6px;padding:7px 6px;font-size:.66rem;border-radius:10px;line-height:1.15}
-}
 .card{border:.5px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#fff;cursor:pointer;box-shadow:0 1px 2px rgba(35,31,28,.06),0 8px 24px rgba(35,31,28,.07);transition:transform .45s var(--spring),box-shadow .45s var(--spring)}
 .card:hover{transform:translateY(-5px);box-shadow:0 2px 4px rgba(35,31,28,.06),0 18px 40px rgba(35,31,28,.14)}
 .card:active{transform:scale(.975);transition-duration:.15s}
@@ -107,7 +95,19 @@ a{color:inherit}
 @media (max-width:760px){.detail-gallery .badge{top:27px;left:27px}}
 .detail-info .enquire + .enquire{margin-top:10px}
 .enquire:active{transform:scale(.96)}
-
+@media (max-width:640px){
+  .wrap{padding:0 14px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .section-head{margin-bottom:28px}
+  .card{border-radius:18px}
+  .card-body{padding:12px;gap:6px}
+  .card-body h3{font-size:1.25rem}
+  .meta{font-size:.74rem}
+  .details{font-size:.78rem;margin-top:0}
+  .price{font-size:.95rem;padding-top:8px}
+  .enquire{margin-top:6px;padding:7px 6px;font-size:.66rem;border-radius:10px;line-height:1.15}
+  .enquire + .enquire{margin-top:6px}
+}
 /* ---------- PRODUCT DETAIL (bottom-sheet style) ---------- */
 #product-detail{display:none;position:fixed;inset:0;z-index:500;background:rgba(35,31,28,.55);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);overflow-y:auto;padding:calc(40px + env(safe-area-inset-top,0px)) 20px calc(40px + env(safe-area-inset-bottom,0px))}
 #product-detail.show{display:flex;align-items:flex-start;justify-content:center;animation:fadeBg .35s ease}
